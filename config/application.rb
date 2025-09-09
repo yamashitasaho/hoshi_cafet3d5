@@ -28,7 +28,7 @@ module Myapp
       g.assets false           # Sprocketsアセット不要
       g.stylesheets false      # 個別CSS不要（Tailwind使用時）
       g.jbuilder false         # JSON APIを使わないなら不要
-      #g.test_framework :rspec  # 後でテスト書くならrspec設定
+      # g.test_framework :rspec  # 後でテスト書くならrspec設定
       g.test_framework nil   # 今はテスト書かないならnil
     end
 
